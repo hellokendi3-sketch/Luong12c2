@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thời Trang Hiện Đại</title>
+
+    <!-- ===== CSS ===== -->
+    <style>
+        /* Bộ chọn thẻ (ưu tiên thấp) */
+        body {
+            background-color: #fdf6f0;
+            font-family: Arial, sans-serif;
+            color: #4b2e2e;
+            margin: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Bộ chọn class (ưu tiên trung bình) */
+        .tieu-de {
+            text-align: center;
+            color: #c97c5d;
+        }
+
+        .noi-dung {
+            background-color: #fff1e6;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .anh-thoi-trang {
+            width: 300px;
+            border: 4px solid #c97c5d;
+            padding: 5px;
+            border-radius: 12px;
+            display: block;
+            margin: 15px auto;
+        }
+
+        /* Bộ chọn ID (ưu tiên cao) */
+        #noi-bat {
+            color: #8b0000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="tieu-de">Xu Hướng Thời Trang 2026</h1>
+
+    <div class="noi-dung">
+        <p>
+            Thời trang hiện đại hướng đến phong cách
+            <span id="noi-bat">tối giản – thanh lịch</span>,
+            sử dụng các gam màu nhẹ nhàng và tinh tế.
+        </p>
+
+        <img src="fashion.jpg" alt="Hình ảnh thời trang" class="anh-thoi-trang">
+
+        <p>
+            Các thiết kế tập trung vào sự thoải mái, phù hợp với nhiều hoàn cảnh
+            nhưng vẫn giữ được nét sang trọng.
+        </p>
+    </div>
+
+    <h2 class="tieu-de">Đăng ký nhận tin thời trang</h2>
+
+    <!-- ===== Biểu mẫu ===== -->
+    <form onsubmit="return kiemTra()">
+        Họ tên:<br>
+        <input type="text" id="hoten"><br><br>
+
+        Email:<br>
+        <input type="text" id="email"><br><br>
+
+        <input type="submit" value="Đăng ký">
+    </form>
+
+    <footer>
+        <p align="center">© 2026 Thời Trang Việt Nam</p>
+    </footer>
+
+    <!-- ===== SCRIPT TRONG – ĐẶT SAU FOOTER ===== -->
+    <script>
+        function kiemTra() {
+            var ten = document.getElementById("hoten").value;
+            var email = document.getElementById("email").value;
+
+            if (ten == "" || email == "") {
+                alert("Vui lòng nhập đầy đủ họ tên và email!");
+                return false;
+            }
+
+            alert("Đăng ký thành công!");
+            return true;
+        }
+    </script>
+
+</body>
+</html>
